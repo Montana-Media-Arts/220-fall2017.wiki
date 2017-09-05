@@ -1,1 +1,1 @@
-Welcome to the 220-fall2017 wiki!
+This is the Homework wiki for the University of Montana, School of Media Art's **Creative Coding II** (MART 220).
