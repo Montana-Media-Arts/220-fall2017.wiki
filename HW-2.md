@@ -1,5 +1,7 @@
 # HW-2  |  Generative Fun w/ Math
 
+**_Due by: Wednesday, October 4th_**
+
 Building from our work in-class, and from The NOC [Chapter 3 - Oscillation](http://natureofcode.com/book/chapter-3-oscillation/), please create a generative sketch exploring some of the following topics.
 
 - Trig
