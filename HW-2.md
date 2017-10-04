@@ -25,5 +25,5 @@ Do this using p5.js so that it can be published to the web.
 
 <!-- - [ExampleFirstName ExampleLastName](https://githubID.github.com/220-repo/link-to-hw) -->
 - [Stephen Round](https://stephenround.github.io/MAR220/rotateEx/)
-- [Emily Griffin] (https://egriffin2.github.io/MART220/p5/HW2/)
+- Emily Griffin https://egriffin2.github.io/MART220/p5/HW2/
 
