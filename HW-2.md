@@ -28,4 +28,4 @@ Do this using p5.js so that it can be published to the web.
 - [Emily Griffin](https://egriffin2.github.io/MART220/p5/HW2/)
 - [Ryan Stipe](https://sngmagician.github.io/CC220/ecosystem/Vectors/index.html)
 - [Ryan Stipe (Spirals)](https://sngmagician.github.io/CC220/Spirals/index.html)
-
+- [Jo Curtis](https://sjocurtis.github.io/CreativeCoding220/HWTwo/p5/empty-example/)
