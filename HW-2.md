@@ -29,4 +29,4 @@ Do this using p5.js so that it can be published to the web.
 - [Ryan Stipe](https://sngmagician.github.io/CC220/ecosystem/Vectors/index.html)
 - [Ryan Stipe (Spirals)](https://sngmagician.github.io/CC220/Spirals/index.html)
 - [Jo Curtis](https://sjocurtis.github.io/CreativeCoding220/HWTwo/p5/empty-example/)
-- [Gabrielle Tusberg](https://gabrielletusberg.github.io/220-Work/HW1/)
+- [Gabrielle Tusberg](https://gabrielletusberg.github.io/220-Work/HW2/)
