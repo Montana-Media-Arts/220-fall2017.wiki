@@ -10,4 +10,4 @@ Do this using p5.js so that it can be published to the web.
 - [Stephen Round](https://stephenround.github.io/MAR220/ecosystem/)
 - [Gabrielle Tusberg](https://gabrielletusberg.github.io/220-Work/HW1/)
 - [Ryan Stipe](https://sngmagician.github.io/CC220/ecosystem/Vectors/index.html)
-- [Jo Curtis](https://sjocurtis.github.io/CreativeCoding220/WeekOne/p5/empty-example/)
+- [Jo Curtis](https://sjocurtis.github.io/CreativeCoding220/HWOne/p5/empty-example/)
